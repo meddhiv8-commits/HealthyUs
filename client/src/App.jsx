@@ -17,11 +17,11 @@ import ResetPassword from "./pages/ResetPassword";
 function App() {
   return (
     <div className="min-h-screen text-white relative flex flex-col">
-      {/* 3D Background will go here */}
+      {/* Fixed 3D Background - fixed position to prevent layout block */}
       <ThreeBackground />
 
       {/* Main App Content */}
-      <div className="z-10 flex flex-col flex-1 relative h-screen overflow-hidden">
+      <div className="z-10 flex flex-col flex-1 relative min-h-screen bg-gradient-to-br from-slate-900 via-purple-900/30 to-slate-900 p-8">
         <Navbar />
 
         <main className="flex-1 flex flex-col h-full overflow-y-auto">
